@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Listing Page • Static</title>
+  <meta name="description" content="Static HTML & CSS PLP for Appscrip task." />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "url": "#product-1" },
+      { "@type": "ListItem", "position": 2, "url": "#product-2" },
+      { "@type": "ListItem", "position": 3, "url": "#product-3" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container headerInner">
+      <a class="brand" href="#" aria-label="Go to homepage">
+        <span class="brandLogo"><img src="../public/favicon.svg" alt="Logo" width="28" height="28"/></span>
+        <span class="brandText">ShopX</span>
+      </a>
+      <form class="search" role="search">
+        <input type="search" placeholder="Search products..." aria-label="Search products"/>
+        <button type="submit">Search</button>
+      </form>
+      <nav class="nav" aria-label="Primary">
+        <a href="#">Men</a><a href="#">Women</a><a href="#">Kids</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main">
+    <aside class="sidebar" aria-label="Filters">
+      <div class="filterGroup">
+        <h2 class="filterHeading">Filters</h2>
+        <button class="resetBtn">Reset all</button>
+      </div>
+      <div class="filterGroup">
+        <div class="filterHeading">Categories</div>
+        <div class="checks">
+          <label><input type="checkbox" /> <span class="badge">men's clothing</span></label>
+          <label><input type="checkbox" /> <span class="badge">women's clothing</span></label>
+          <label><input type="checkbox" /> <span class="badge">electronics</span></label>
+        </div>
+      </div>
+      <div class="filterGroup">
+        <div class="filterHeading">Price</div>
+        <div class="rangeRow">
+          <input type="number" value="10"/> <input type="range" min="0" max="100" value="10"/>
+        </div>
+        <div class="rangeRow">
+          <input type="number" value="90"/> <input type="range" min="0" max="100" value="90"/>
+        </div>
+      </div>
+    </aside>
+
+    <section>
+      <header class="toolbar">
+        <h1>Products</h1>
+        <div class="count">12 items</div>
+        <label><span class="visually-hidden">Sort products</span>
+          <select class="sortSelect">
+            <option>Sort: Relevance</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+          </select>
+        </label>
+      </header>
+
+      <section class="grid" aria-label="Products grid">
+        <!-- cards -->
+        <article id="product-1" class="card" aria-labelledby="p1-title">
+          <div class="cardMedia"><img src="../public/assets/blue-shirt.svg" alt="Image of Blue Shirt" width="600" height="600"/></div>
+          <div class="cardBody">
+            <h3 id="p1-title" class="title">Blue Shirt</h3>
+            <div class="priceRow"><span class="price">$29.99</span><span class="rating">★ 4.3 (120)</span></div>
+            <div class="cta"><button class="addBtn">Add to Cart</button><button class="wishBtn">♡</button></div>
+          </div>
+        </article>
+        <article id="product-2" class="card" aria-labelledby="p2-title">
+          <div class="cardMedia"><img src="../public/assets/running-shoes.svg" alt="Image of Running Shoes" width="600" height="600"/></div>
+          <div class="cardBody">
+            <h3 id="p2-title" class="title">Running Shoes</h3>
+            <div class="priceRow"><span class="price">$79.00</span><span class="rating">★ 4.7 (220)</span></div>
+            <div class="cta"><button class="addBtn">Add to Cart</button><button class="wishBtn">♡</button></div>
+          </div>
+        </article>
+        <article id="product-3" class="card" aria-labelledby="p3-title">
+          <div class="cardMedia"><img src="../public/assets/leather-bag.svg" alt="Image of Leather Bag" width="600" height="600"/></div>
+          <div class="cardBody">
+            <h3 id="p3-title" class="title">Leather Bag</h3>
+            <div class="priceRow"><span class="price">$120.00</span><span class="rating">★ 4.5 (80)</span></div>
+            <div class="cta"><button class="addBtn">Add to Cart</button><button class="wishBtn">♡</button></div>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerInner">
+      <p>© 2025 ShopX. All rights reserved.</p>
+      <p>Static PLP • Built for Appscrip assignment</p>
+    </div>
+  </footer>
+</body>
+</html>
